@@ -45,7 +45,7 @@ public class CVBuilder extends JFrame {
         topPanel.add(new JLabel("Рівень освіти:"));
         topPanel.add(eduPanel);
         topPanel.add(new JLabel("Досвід роботи та навички:"));
-        topPanel.add(new JLabel("")); // Порожня клітинка для вирівнювання
+        topPanel.add(new JLabel(""));
 
         add(topPanel, BorderLayout.NORTH);
 

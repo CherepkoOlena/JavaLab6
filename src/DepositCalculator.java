@@ -7,7 +7,7 @@ public class DepositCalculator extends JFrame {
         setTitle("Депозитний калькулятор");
         setSize(380, 220);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
-        setLocationRelativeTo(null); // Вікно по центру екрана
+        setLocationRelativeTo(null);
 
 
         setLayout(new GridLayout(5, 2, 5, 5));
